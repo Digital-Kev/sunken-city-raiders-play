@@ -10,6 +10,15 @@ A bright, fast, cel-shaded side-scrolling brawler with loot and roguelike runs.
 
 [Open it with every raider unlocked](https://digital-kev.github.io/sunken-city-raiders-play/?unlock). That mode keeps its own separate saves.
 
-This version is single-player, or several players on one screen with gamepads. Progress is saved in your browser. Use Export save in the menu to keep a copy or move it to another device.
+## Play with friends
 
-This repository holds only the built game. It includes [three.js](https://threejs.org), used under the MIT license (see `three-LICENSE.txt`).
+Up to four raiders can sail together, online or on one screen with gamepads.
+
+1. One player presses **Host online crew**, then shares the invite link or the four-letter code from the menu.
+2. Everyone else opens the link, or enters the code and presses **Join crew**.
+
+The host's device runs the game, so the crew ends when the host leaves. A computer makes the best host; a phone stops when its screen locks. Everyone keeps their own loot and levels on their own device. Players connect directly to each other, so their devices can see each other's IP address. Some networks, mostly mobile data, block direct connections. Wi-Fi usually works.
+
+Progress is saved in your browser. Use Export save in the menu to keep a copy or move it to another device.
+
+This repository holds only the built game. It includes [three.js](https://threejs.org), and [PeerJS](https://peerjs.com), both used under the MIT license (see `three-LICENSE.txt` and `peerjs-LICENSE.txt`).
