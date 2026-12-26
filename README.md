@@ -19,6 +19,12 @@ Up to four raiders can sail together, online or on one screen with gamepads.
 
 The host's device runs the game, so the crew ends when the host leaves. A computer makes the best host; a phone stops when its screen locks. Everyone keeps their own loot and levels on their own device. Players connect directly to each other, so their devices can see each other's IP address. Some networks, mostly mobile data, block direct connections. Wi-Fi usually works.
 
-Progress is saved in your browser. Use Export save in the menu to keep a copy or move it to another device.
+## Play offline
+
+Open the game once with a connection and wait for the "Solo play now works offline" message. After that it opens without internet. Online crews still need a connection.
+
+## Saves
+
+Progress is saved in your browser. The game asks the browser to protect it, but clearing the site's data still erases it, and on an iPhone the home screen app keeps separate saves from Safari. Use Export save in the menu to keep a copy or move it to another device.
 
 This repository holds only the built game. It includes [three.js](https://threejs.org), and [PeerJS](https://peerjs.com), both used under the MIT license (see `three-LICENSE.txt` and `peerjs-LICENSE.txt`).
