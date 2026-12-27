@@ -1,6 +1,6 @@
 // Keeps a copy of the game on the device, so solo play works with no connection.
 // `vite.config.ts` fills in the file list for each build and writes this out as `sw.js` in the web build.
-const MAIN = 'assets/index-DltjruIx.js', FILES = ["assets/index-DltjruIx.js","assets/bundler-Qguilg1P.js","assets/clock-GjfiQdwM.js","assets/index-DFq4n8DN.css","icon-180.png","icon-192.png","icon-512.png","icon-round.png","icon-tab.png","manifest.webmanifest","title.png"], NAME = `scr-play-${MAIN}`, PATIENCE = 4000;
+const MAIN = 'assets/index-BC7llaKG.js', FILES = ["assets/index-BC7llaKG.js","assets/bundler-Qguilg1P.js","assets/clock-GjfiQdwM.js","assets/index-qMDsfK7D.css","icon-180.png","icon-192.png","icon-512.png","icon-round.png","icon-tab.png","manifest.webmanifest","title.png"], NAME = `scr-play-${MAIN}`, PATIENCE = 4000;
 
 self.addEventListener('install', (e) => e.waitUntil((async () => {
   // Just after publishing, a stale page can still be served. Storing it would mix two versions, so fail and let the next visit try again.
